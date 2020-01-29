@@ -1,0 +1,68 @@
+## Load the sSMLM Images
+* Open ImageJ
+* Drag the sSMLM images into the ImageJ window or load the sSMLM images 
+
+## Launch the RainbowSTORM sSMLM Analysis  Screen
+* Select Plugins-> RainbowSTORM->sSMLM Analysis from the ImageJ menu
+
+## Camera Setup
+* Set the camera parameters
+  * Camera pixel size in nanometers
+  * Conversion factor between photons and digital units
+  * The base-level offset of the camera in digital units
+  * Electron multiplier gain of the camera 
+
+## Crop sSMLM Image
+* Use the Rectangular Selection tool from ImageJ's toolbar to select the spatial image in the sSMLM image or manually input the parameters of the rectangle into the text fields(initial x position, initial y position, rectangle width, and rectangle height) on the sSMLM Analysis screen
+* Press the 'Crop sSMLM Image' button on the sSMLM Analysis screen to separate the sSMLM images into spatial and spectral images
+* Press the 'Save Parameters' button to save the camera setup and cropping parameters (optional)- use an appropriate name to prevent overwriting other RainbowSTORM files
+ 
+## Spatial Analysis
+* Open ThudenSTORM
+* Make sure the camera settings used in ThunderSTORM and RainbowSTORM are the same
+* Analyse the spatial images using ThunderSTORM 
+* Save the results (don't overwrite any of the previously saved files) 
+* Required ThunderSTORM fields:
+  * frame: the frame of each localization
+  * x: the x position of each localization
+  * y: the y position of each localization
+  * intensity (photons): total photons of the fitted blinking event in the spatial domain
+  * sigma (spatial sigma): the standard deviation of the fitted emission event in the spatial domain
+  * uncertainty (localization uncertainty): the estimated uncertainty in the lateral position of each fitted emission events
+* For three-dimensional images the sigma field will be replaced by the following fields:
+  * z: the axial position of each localization
+  * sigma1 (spatial sigma1): the standard deviation of the fitted emission event in the spatial domain along the lateral axis for 3D sSMLM images
+  * sigma2 (spatial sigma2): the standard deviation of the fitted emission event in the spatial domain along the axial axis for 3D sSMLM images
+* Close ThunderSTORM 
+
+## Visualization Settings
+* Set the reconstruction method (scatter plot, averaged gaussian image) and magnification for the image reconstruction on  the sSMLM Analysis Screen
+
+## Load spatial and calibration information
+* Load ThunderSTORM results into RainbowSTORM
+* Load Calibration Information into RainbowSTORM
+
+## Background Subtraction
+* For automatic global background threshold selection:
+  * Check the 'Automatic Background Subtraction' checkbox
+  * Press the 'Subtract' button
+* For manual global background threshold:
+  * Uncheck the 'Automatic Background Subtraction' checkbox
+  * Input the digitized pixel value from the sample background 
+  * Press the 'Subtract' button
+
+## Spectroscopic Analysis
+* Set the processing parameters (Default settings are optimized for Far Red dyes e.g. Alexa Fluor 647 with spectral centroids ranging from 670 nm to 700 nm):
+  * Localization pixel shift (number of pixels to cover the point spread function): +/- 1 to 3
+  * Spectrum width:
+    * For automatic spectrum width measurements, check the 'Fit Spectrum Width' checkbox
+    * For user-defined spectrum width
+      * Uncheck the 'Fit Spectrum Width' checkbox 
+      * Manually input the average spectrum width of the dye being used
+  * Input spectrum window range (recommended range for spectral centroid estimation 100-150 nm)
+* Check the 'Remove Overlapping Spectra' checkbox to excluded localizations with overlapping spectra (optional)
+* Preview the results of the spectroscopic analysis for individual localizations (optional)
+* Press the 'Run Analysis' to calculate the results of the spectroscopic analysis for all localizations
+
+
+
