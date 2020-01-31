@@ -33,6 +33,7 @@
   * z: the axial position of each localization
   * sigma1 (spatial sigma1): the standard deviation of the fitted emission event in the spatial domain along the lateral axis for 3D sSMLM images
   * sigma2 (spatial sigma2): the standard deviation of the fitted emission event in the spatial domain along the axial axis for 3D sSMLM images
+* (Optional) Select the 'Drift Correction' tab. Check the save to file checkbox, provide a filename and set the drift correction parameters. Press the apply button to apply and save the drift correction file. 
 * Close ThunderSTORM 
 
 ## Visualization Settings
