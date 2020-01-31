@@ -21,7 +21,7 @@
 * Open ThudenSTORM
 * Make sure the camera settings used in ThunderSTORM and RainbowSTORM are the same
 * Analyse the spatial images using ThunderSTORM 
-* Save the results (don't overwrite any of the previously saved files) 
+* Export the results (don't overwrite any of the previously saved files) 
 * Required ThunderSTORM fields:
   * frame: the frame of each localization
   * x: the x position of each localization
