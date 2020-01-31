@@ -20,7 +20,7 @@ RainbowSTORM is an open-source, user-friendly ImageJ/Fiji plugin for end-to-end 
 
 - **Data Visualization:** The spectral images, line plot of the average line spectra, and scatter plots of the centroids versus the spectral photon counts are displayed on the visualization screen. RainbowSTORM also allows users to plot histograms of the spatial and spectral fields.
 
-- **Spectroscopic Super-Resolution Image Rendering:** RainbowSTORM uses the spectral centroids and the coordinates of each localization to render True-Color super-resolution reconstructions. 
+- **Spectroscopic Super-Resolution Image Rendering:** RainbowSTORM uses the spectral centroids and the coordinates of each localization to render Pseudo-colored super-resolution reconstructions. 
 
 - **sSMLM Post-Processing:** After spectroscopic analysis has been performed, users can perform a variety of post-processing steps including drift correction, image quality analysis using Fourier correlation analysis, and generation of multicolor super-resolution images with channels classified based on the spectral centroids. The histograms of the spatial and spectral fields can be visualized and used to select specific segments localizations or remove outliers. Application of the post-processing filters updates the Pseudo-colored super-resolution reconstructions, spectral images, line plot of the average spectra as well as the centroid versus photon scatter plot. The original sSMLM data can be reloaded using RainbowSTORM's reset option.
 
