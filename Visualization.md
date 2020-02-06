@@ -1,7 +1,9 @@
-## Pseudo-Colored super-resolution reconstruction
-Pseudo-Colored super-resolution reconstructions are color-coded using the  spectral centroids of each localization to set a color-range 
+The RainbowSTORM visualization screen along with the pseudo-colored super-resolution images with its associated colorbar can be launched from the Analysis screen or the Import screen.
 
-![sSMLM Image Example](https://github.com/FOIL-NU/RainbowSTORM/blob/master/rs-ij-plugin-v1/GIFs/WF_31_1.png)
+![Visualization screen example](https://github.com/FOIL-NU/RainbowSTORM/blob/master/rs-ij-plugin-v1/GIFs/WF_21_4.png)
+
+## Pseudo-Colored super-resolution reconstruction
+Pseudo-Colored super-resolution reconstructions are color-coded using the spectral centroids of each localization to set a color-range displayed in the colorbar.
 
 ## Visualization screen
 
