@@ -30,7 +30,7 @@ The RainbowSTORM visualization screen can be used to perform the following actio
 * Save Spectroscopic Data: The spectroscopic data currently displayed can be saved as two CSV file for future analysis. The first file saves all RainbowSTORM fields and the second file includes all RainbowSTORM fields as well as the values for the full spectrum range. RainbowSTORM appends the "_spec" to the second file which can be loaded into RainbowSTORM using the Import screen.
 
 ## RainbowSTORM Fields and Descriptions
-* id - Index of each fitted blinking event.
+* id - Index of the current fitted blinking events.
 * frame - The frame of each blinking event. 
 * x - The subpixel x position of each blinking event. Used to reconstruct the super-resolution images. Values are confined within the bounds of the original image or selected region of interest. Estimated using ThunderSTORM.
 * y - The subpixel y position of each blinking event. Used to reconstruct the super-resolution images. Values are confined within the bounds of the original image or selected region of interest. Estimated using ThunderSTORM.
