@@ -8,7 +8,7 @@
 
 ## Calibrate Images
 * Double click on the line plot displayed in the uncalibrated spectrum graph to update the value of the current peak value text field starting with the first peak representing the spatial peak position). See example below:
-![Calibration Example](rs-ij-plugin-v1/GIFs/calibration.gif)
+![Calibration Example](https://github.com/FOIL-NU/RainbowSTORM/blob/master/rs-ij-plugin-v1/GIFs/calibration.gif)
 * Press the 'Set' button to update the activated text field
 * Use the 'Previous' and 'Next' buttons to change which text field is activated
 * All fields can also be manually updated
