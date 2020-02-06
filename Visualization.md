@@ -19,7 +19,10 @@ The RainbowSTORM visualization screen can be used to perform the following actio
     * Averaged Gaussian: Super-resolution reconstruction generated from 2D Gaussians representing the x and y positions of each localization where the radius of each gaussian corresponds to the localization uncertainty.
 * Apply Filters: The localizations can be filtered by specifying the start and end value for the accepted range of each RainbowSTORM field selected from the Filter combo box.
 * Restrict to Data based on a ROI: ImageJ's rectangular selection tool is used to select a region of interest (ROI in the sSMLM reconstruction then pressing the "Restrict to ROI" button to select localizations within the ROI.
-* Display 3D sSMLM Images: The "Display 3D sSMLM" button is only available for 3D sSMLM images acquired using the astigmatism method. astigmatism method. Pressing this button renders a stack of images color-code by their spectral centroid with each image in the stack based on the axial information for each localization.
+* Display 3D sSMLM Images: The "Display 3D sSMLM" button is only available for 3D sSMLM images acquired using the astigmatism method. astigmatism method. Pressing this button renders a stack of images color-code by their spectral centroid with each image in the stack based on the axial information for each localization. An example is shown below:
+
+![3D Example](https://github.com/FOIL-NU/RainbowSTORM/blob/master/rs-ij-plugin-v1/GIFs/WF_24_1.png)
+
 * Classify data by centroid: The "Classify by Centroid" button launches the RainbowSTORM Classification screen where localizations can be grouped by their spectral centroids into image channels with predefined colors.
 * Calculate the FRC: Pressing the "Calculate FRC" button performs Fourier Ring Correlation (FRC) analysis for the sSMLM super-resolution reconstruction. FRC analysis takes spatial sampling and localization uncertainty into consideration when determining the resolution of super-resolution reconstructions. The resulting FRC plot and Fourier Image REsolution (FIRE) number are generated. 
 * Reset sSMLM Data: Pressing the "Reset sSMLM Data" button removes any RainbowSTORM filters or drift-correction which have been applied to the data. 
