@@ -1,6 +1,8 @@
 ## Pseudo-Colored super-resolution reconstruction
 Pseudo-Colored super-resolution reconstructions are color-coded using the  spectral centroids of each localization to set a color-range 
 
+![sSMLM Image Example](https://github.com/FOIL-NU/RainbowSTORM/blob/master/rs-ij-plugin-v1/GIFs/WF_31_1.png)
+
 ## Visualization screen
 
 ![Visualization Screen Example](https://github.com/FOIL-NU/RainbowSTORM/blob/master/rs-ij-plugin-v1/GIFs/WF_32_1.png)
