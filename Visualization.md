@@ -4,6 +4,7 @@ Pseudo-Colored super-resolution reconstructions are color-coded using the  spect
 ## Visualization screen
 
 ![Visualization Screen Example](https://github.com/FOIL-NU/RainbowSTORM/blob/master/rs-ij-plugin-v1/GIFs/WF_32_1.png)
+
 The RainbowSTORM visualization screen displays the following plots:
 * Spectral images of each of the current localizations
 * The average spectrum of the current localizations
