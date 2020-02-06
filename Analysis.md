@@ -54,14 +54,17 @@
 
 ## Spectroscopic Analysis
 * Set the processing parameters (Default settings are optimized for Far Red dyes e.g. Alexa Fluor 647 with spectral centroids ranging from 670 nm to 700 nm):
-  * Localization pixel shift (number of pixels to cover the point spread function): +/- 1 to 3
-  * Spectrum width:
-    * For automatic spectrum width measurements, check the 'Fit Spectrum Width' checkbox
-    * For user-defined spectrum width
-      * Uncheck the 'Fit Spectrum Width' checkbox 
-      * Manually input the average spectrum width of the dye being used
   * Input spectrum window range (recommended range for spectral centroid estimation 100-150 nm)
-* Check the 'Remove Overlapping Spectra' checkbox to excluded localizations with overlapping spectra (optional)
+  * Check the 'Remove Overlapping Spectra' checkbox to excluded localizations with overlapping spectra (optional)
+  * For advanced settings, check the 'Advanced Settings' checkbox:
+    * Spectrum width:
+      * For automatic spectrum width measurements, check the 'Fit Spectrum Width' checkbox
+      * For user-defined spectrum width
+        * Uncheck the 'Fit Spectrum Width' checkbox 
+        * Manually input the average spectrum width of the dye being used
+     * Localization pixel shift defines the number of pixels to cover the point spread function. The input range is from 1 to 3
+     * The Y-compensation field corrects differences between the spectral and spatial images of each localization along the y-axis. The input range is from -5 to 5.
+
 * Preview the results of the spectroscopic analysis for individual localizations (optional)
 * Press the 'Run Analysis' to calculate the results of the spectroscopic analysis for all localizations
 
