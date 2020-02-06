@@ -5,6 +5,8 @@
 ## Launch the RainbowSTORM sSMLM Analysis  Screen
 * Select Plugins-> RainbowSTORM->sSMLM Analysis from the ImageJ menu
 
+![Analysis Screen Example](https://github.com/FOIL-NU/RainbowSTORM/blob/master/rs-ij-plugin-v1/GIFs/WF_8_2.png)
+
 ## Camera Setup
 * Set the camera parameters
   * Camera pixel size in nanometers
