@@ -1,5 +1,5 @@
 Install the RainbowSTORM
-* Download the RainbowSTORM plugin (Rainbow_STORM.jar) the latest RainbowSTORM release is located [here](https://github.com/FOIL-NU/RainbowSTORM/tree/master/rs-ij-plugin-v1/Current%20Release). 
+* Download the RainbowSTORM plug-in (Rainbow_STORM.jar) the latest RainbowSTORM release is located [here](https://github.com/FOIL-NU/RainbowSTORM/tree/master/rs-ij-plugin-v1/Current%20Release). 
 * Copy the file into the Plugins subfolder of your ImageJ installation (e.g. “C:\Program Files\ImageJ\plugins”) 
 * Verify the successful installation of RainbowSTORM 
 * Restart ImageJ 
