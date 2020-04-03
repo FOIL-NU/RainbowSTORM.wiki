@@ -2,7 +2,7 @@ Welcome to the RainbowSTORM wiki!
 
 ## About
 
-RainbowSTORM is an open-source, user-friendly ImageJ/Fiji plugin for end-to-end spectroscopic analysis and visualization of sSMLM data. RainbowSTORM provides a variety of spectroscopic processing and post-processing methods that allow users to calibrate, preview, and quantitatively analyze emission spectra acquired using a wide range of sSMLM systems and fluorescent molecules.
+RainbowSTORM is an open-source, user-friendly ImageJ/Fiji plug-in for end-to-end spectroscopic analysis and visualization of sSMLM data. RainbowSTORM provides a variety of spectroscopic processing and post-processing methods that allow users to calibrate, preview, and quantitatively analyze emission spectra acquired using a wide range of sSMLM systems and fluorescent molecules.
 
 ## Tutorials
 * [Installation](https://github.com/FOIL-NU/RainbowSTORM/wiki/Installation) 
