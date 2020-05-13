@@ -7,7 +7,7 @@ RainbowSTORM is an open-source, user-friendly ImageJ/Fiji plug-in for end-to-end
 ## Tutorials
 * [Installation](https://github.com/FOIL-NU/RainbowSTORM/wiki/Installation) 
 * [System Calibration](https://github.com/FOIL-NU/RainbowSTORM/wiki/System-Calibration)
-* [ssMLM Analysis](https://github.com/FOIL-NU/RainbowSTORM/wiki/Analysis)
+* [sSMLM Analysis](https://github.com/FOIL-NU/RainbowSTORM/wiki/Analysis)
 * [sSMLM Visualization](https://github.com/FOIL-NU/RainbowSTORM/wiki/Visualization)
 * [Import sSMLM Results](https://github.com/FOIL-NU/RainbowSTORM/wiki/Import-sSMLM-Results)
 
