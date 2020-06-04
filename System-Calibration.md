@@ -12,7 +12,7 @@
 ![Calibration Example](https://github.com/FOIL-NU/RainbowSTORM/blob/master/rs-ij-plugin-v1/GIFs/calibration.gif)
 
 * Press the 'Set' button to update the activated text field
-* Use the 'Previous' and 'Next' buttons to change which text field is activated
+* Use the 'Previous' and 'Next' buttons to change which text field is activated. The activated text field is highlighted in green.
 * All fields can also be manually updated
 * Update the correlated wavelength values. See an example of the correlated wavelengths for the test calibration images from a calibration lamp below:
 
